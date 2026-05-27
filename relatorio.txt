@@ -1,5 +1,4 @@
 === RELATÓRIO ===
-Vit�o - Média:5.5 - Recuperação
-Laura - Média:8 - Aprovado
+aluno - Média:4.5 - Reprovado
 
-Resumo: 1 aprovados, 1 em recuperação, 0 reprovados.
+Resumo: 0 aprovados, 0 em recuperação, 1 reprovados.
